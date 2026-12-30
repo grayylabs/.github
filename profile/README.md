@@ -4,6 +4,23 @@
 
 Grayy Labs makes open source tools for people building with AI. The names are silly. The testing isn't.
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/grayylabs/.github/main/profile/watchdawg-dark.png"><img src="https://raw.githubusercontent.com/grayylabs/.github/main/profile/watchdawg-light.png" height="36" align="absmiddle" alt=""></picture>Watchdawg
+
+Cleans up your codebase and shows you that nothing broke. It finds code that drifted apart, stopped halfway
+or is used by nobody, and tidies it. Then it runs your old code and your new code side by side.
+
+In a project of 21,375 lines, Claude Code alone found none of the five hidden errors, where the program says
+all is well and it isn't. **Watchdawg found all five, in both runs.** We built that project ourselves and hid
+the faults in it. [How we measured it](https://github.com/grayylabs/watchdawg/blob/main/docs/EVALS.md)
+
+```sh
+claude plugin marketplace add grayylabs/watchdawg
+claude plugin install watchdawg@watchdawg
+```
+
+Then start a new session and say "clean this up".
+**[See Watchdawg, or install it in Codex](https://github.com/grayylabs/watchdawg#install)**
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/grayylabs/.github/main/profile/prowl-dark.png"><img src="https://raw.githubusercontent.com/grayylabs/.github/main/profile/prowl-light.png" height="36" align="absmiddle" alt=""></picture>Prowl
 
 A product manager for your coding agent. It asks first whether something is worth building, suggests the
@@ -45,15 +62,6 @@ lists free, confidential services in your country.
 Nothing phones home: no account, no server of ours, no telemetry. Each repo has its test cases,
 method and scores, the weakest ones included. All of it is MIT, so fork it, ship it, sell it. And every
 project is a dog. Prowl is technically a wolf. We let it in anyway.
-
-<br>
-
-<p>
-  <img src="https://raw.githubusercontent.com/grayylabs/.github/main/profile/watchdawg.png" width="880" alt="Watchdawg. Next out of the gate.">
-</p>
-
-Watchdawg is still in training, so it stays in the yard until it passes its tests. We'll tell you what it does
-once it does it well.
 
 <br>
 
