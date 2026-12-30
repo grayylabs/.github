@@ -60,8 +60,8 @@ lists free, confidential services in your country.
 ## House rules
 
 Nothing phones home: no account, no server of ours, no telemetry. Each repo has its test cases,
-method and scores, the weakest ones included. All of it is MIT, so fork it, ship it, sell it. And every
-project is a dog. Prowl is technically a wolf. We let it in anyway.
+method and scores, the weakest ones included. And every project is a dog. Prowl is technically a wolf.
+We let it in anyway.
 
 <br>
 
